@@ -1,0 +1,8 @@
+class Solution:
+    def maxDistinctNum(self, arr, k):
+        # code here
+        a = set(arr)
+        n = len(arr) - len(a)
+        if n >= k:
+            return len(a)
+        return len(a)+n-k
