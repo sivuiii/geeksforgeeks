@@ -1,0 +1,12 @@
+class Solution:
+    def areAnagrams(self, s1, s2):
+       # code here
+        d = dict()
+        for key in s1:
+           d[key] = d.get(key, 0)+ 1
+        for key in s2:
+           d[key] = d.get(key, 0)- 1
+        for key in d:
+            if d[key] != 0 :
+                return False
+        return True        
