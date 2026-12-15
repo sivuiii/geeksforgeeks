@@ -1,0 +1,8 @@
+class Solution:
+    def checkPangram(self,s):
+        #code here
+        a = set()
+        for elem in s.lower():
+            if elem.isalpha() :
+                a.add(elem)
+        return len(a) == 26
